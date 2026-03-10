@@ -1,0 +1,250 @@
+/* VARIABLES DE COLOR DEL SITIO */
+:root {
+    --bg: #dfd7e2;       /* color de fondo de la página */
+    --text: #3a2d4f;     /* color principal del texto */
+    --primary: #9b5de5;  /* color principal (morado) */
+    --secondary: #f15bb5;/* color secundario (rosado) */
+    --accent: #fee440;   /* color decorativo */
+}
+
+/* COLORES CUANDO SE ACTIVA EL MODO OSCURO */
+body.dark-mode {
+    --bg: #1e1b2e;
+    --text: #f5f5f5;
+    --primary: #c77dff;
+    --secondary: #ff85c1;
+    --accent: #ffd166;
+}
+
+/* ESTILO GENERAL DE TODA LA PÁGINA */
+body {
+    background: var(--bg);     /* usa la variable de color de fondo */
+    color: var(--text);        /* usa la variable de texto */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    transition: 0.4s;          /* animación cuando cambian colores */
+    scroll-behavior: smooth;   /* desplazamiento suave */
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+.navbar {
+    position: sticky; /* hace que el menú se quede fijo arriba */
+    top: 0;
+
+    display: flex; /* activa flexbox */
+    justify-content: space-between; /* separa elementos */
+    align-items: center;
+
+    background: #9b5de5;   /*color del menu*/ 
+    padding: 15px 40px;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    z-index: 100;
+}
+
+/* lista de enlaces */
+.nav-links {
+    list-style: none; /* quita los puntos de la lista */
+    display: flex;
+    gap: 20px;
+}
+
+/* estilo de los enlaces */
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* color cuando pasas el mouse */
+.nav-links a:hover {
+    color: var(--secondary);
+}
+
+/* ---------------- HERO (PORTADA) ---------------- */
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* título principal */
+.hero h1 {
+    font-size: 2.2rem;
+    color: var(--primary);
+}
+
+/* descripción debajo del título */
+.hero-desc {
+    color: var(--secondary);
+    font-size: 1.1rem;
+}
+
+/* ---------------- FOTO PERFIL ---------------- */
+
+.perfil {
+    width: 200px;       /* tamaño de la foto */
+    height: auto;
+
+    border-radius: 10px; /* bordes redondeados */
+    border: 4px solid var(--secondary);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    margin-top: 10px;
+}
+
+/* ---------------- SECCIONES ---------------- */
+
+.section {
+    padding: 60px 10%; /* espacio interno */
+}
+
+/* títulos principales */
+h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* ---------------- TARJETAS DE HABILIDADES ---------------- */
+
+.skills-grid {
+    display: grid;
+
+    /* crea columnas automáticas adaptables */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 25px;
+}
+
+/* estilo de cada tarjeta */
+.skill-card {
+    border: none;
+    background: var(--bg);
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+/* animación al pasar el mouse */
+.skill-card:hover {
+    transform: translateY(-8px);
+    background: #c77dff;
+    color: white;
+    box-shadow: 0 8px 25px rgba(155,93,229,0.3);
+}
+
+/* ---------------- BARRAS DE PROGRESO ---------------- */
+
+.skill-bar {
+    margin: 15px 0;
+}
+
+/* barra de progreso */
+.progress {
+    height: 10px;
+
+    background: linear-gradient(90deg, var(--secondary), var(--primary));
+
+    border-radius: 5px;
+}
+
+/* ---------------- BOTONES ---------------- */
+
+button {
+    background: linear-gradient(135deg, var(--secondary), var(--primary));
+
+    border: none;
+
+    padding: 10px 18px;
+
+    color: white;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* animación al pasar mouse */
+button:hover {
+    transform: scale(1.05);
+}
+
+/* ---------------- FORMULARIO ---------------- */
+
+form input,
+form textarea {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin: 8px 0;
+
+    border-radius: 6px;
+
+    border: 1px solid #ddd;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    background: var(--primary);
+
+    color: white;
+}
+
+/* ---------------- MAPA ---------------- */
+
+.map-container img{
+
+    width:100%;
+
+    max-width:600px;
+
+    height:auto;
+
+    border-radius:10px;
+
+    margin-top:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* contenedor principal de la portada */
+.hero-container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:40px;
+}
+
+/* texto del hero */
+.hero-text{
+    max-width:600px;
+}
+
+body.dark-mode .skill-card{
+background:#2a2640;
+color:white;
+}

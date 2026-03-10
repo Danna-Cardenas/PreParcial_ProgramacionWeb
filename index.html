@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina web - Danna Cardenas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#quien-soy">¿Quién soy?</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button id="theme-toggle"> Modo Oscuro</button>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-container">    
+
+            <div class="hero-text">
+            <h1>Danna Sharik Cardenas Hernandez</h1>
+            <p class="hero-desc">Estudiante de Ingeniería de Sistemas | Apasionada por la tecnologia</p>
+            </div>
+
+            <img src="imagenes/Foto tipo carnet.jpeg" alt="Danna Cardenas" class="perfil">
+
+            </div>
+            
+        </section>
+    </header>
+
+
+    <section id="quien-soy" class="section">
+        <h2>¿Quién soy?</h2>
+        <div class="bio-container">
+            <p id="bio-text">
+                Soy estudiante de Ingeniería de Sistemas apasionada por la tecnología y el desarrollo de software. 
+                Actualmente me encuentro fortaleciendo mis conocimientos en programación, desarrollo web y bases de datos. 
+                Me gusta aprender nuevas herramientas tecnológicas que me permitan crear soluciones innovadoras y mejorar procesos. 
+                También disfruto trabajar en equipo y participar en proyectos académicos que me ayuden a crecer profesionalmente.
+                
+                <span id="extra-bio" style="display:none;">
+                    Además, me interesa el diseño de interfaces y la creación de aplicaciones que faciliten la vida de las personas. 
+                    Mi objetivo es convertirme en una profesional capaz de desarrollar soluciones tecnológicas eficientes e innovadoras.
+                </span>
+            </p>
+            <button id="btn-read-more">Leer más</button>
+        </div>
+
+        <div class="datos-personales">
+            <ul>
+                <li><strong>Ciudad:</strong> Cúcuta, Colombia</li>
+                <li><strong>Carrera:</strong> Ingeniería de Sistemas</li>
+                <li><strong>Semestre:</strong> 8 </li>
+                <li><strong>Idiomas:</strong> Español </li>
+                <li><strong>Universidad:</strong> Universidad de Santander </li>
+            </ul>
+        </div>
+
+        <div class="datos-curiosos">
+            <ul>
+                <li>Me gusta mucho el sushi</li>
+                <li> Me gusta bailar</li>
+                <li> Me gusta el color morado </li>
+            </ul>
+        </div>
+
+        <div class="skills-levels">
+            <h3>Nivel de Dominio</h3>
+            <div class="skill-bar"><span>Java</span> <div class="progress" style="width: 45%;"></div></div>
+            <div class="skill-bar"><span>HTML/CSS</span> <div class="progress" style="width: 60%;"></div></div>
+            <div class="skill-bar"><span>Git</span> <div class="progress" style="width: 75%;"></div></div>
+            <div class="skill-bar"><span>SQL</span> <div class="progress" style="width: 10%;"></div></div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="section">
+        <h2>Habilidades e Intereses</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn" data-category="all">Todas</button>
+            <button class="filter-btn" data-category="tecnico">Técnicas</button>
+            <button class="filter-btn" data-category="personal">Personales</button>
+        </div>
+        
+        <p>Mostrando: <span id="card-count">6</span> tarjetas</p>
+
+        <div class="skills-grid" id="skills-grid">
+            <div class="skill-card tecnico"><h3>Programación</h3><p>Dominio de lenguajes base</p></div>
+            <div class="skill-card tecnico"><h3>Web Dev</h3><p>Creación de sitios con HTML y CSS</p></div>
+            <div class="skill-card tecnico"><h3>Git</h3><p>Control de versiones y trabajo en equipo</p></div>
+            <div class="skill-card personal"><h3>Resolución</h3><p>Enfoque analítico en problemas</p></div>
+            <div class="skill-card personal"><h3>Gestión</h3><p>Aplicación de normas PMBOK</p></div>
+            <div class="skill-card personal"><h3>Trabajo en equipo</h3><p>Colaboración efectiva </p></div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <h2>Contacto</h2>
+        <form id="contact-form">
+            <input type="text" id="nombre" placeholder="Nombre completo" required>
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+            <input type="text" id="asunto" placeholder="Asunto (mín. 5 carac.)" minlength="5" required>
+            <textarea id="mensaje" placeholder="Tu mensaje (mín. 20 carac.)" minlength="20" required></textarea>
+            <span id="form-error" class="error-msg"></span>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+        
+        <div class="social-links">
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            <a href="https://github.com" target="_blank">GitHub</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+        </div>
+
+        <div class="map-container">
+            <h3>Mi Ubicación: Cúcuta, Colombia</h3>
+            <img src="imagenes/Cucuta.webp" alt="Mapa de Cúcuta">
+        </div>
+    </section>
+
+    <footer>
+        <p>Danna Cardenas &copy; 2026</p>
+        <p>"El éxito es la suma de pequeños esfuerzos repetidos día tras día"</p>
+        <div class="footer-links">
+            <a href="#inicio">Inicio</a> | <a href="#quien-soy">Bio</a> | <a href="#contacto">Contacto</a>
+        </div>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Volver al inicio</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
